@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; padding: 1rem; }
+#board { margin-top: 1rem; }
+table.sudoku { border-collapse: collapse; }
+table.sudoku td { border: 1px solid #999; width: 36px; height: 36px; padding: 0; }
+table.sudoku input { width: 100%; height: 100%; border: none; text-align: center; font-size: 18px; }
+table.sudoku td:nth-child(3), table.sudoku td:nth-child(6) { border-right: 2px solid #333; }
+table.sudoku tr:nth-child(3) td, table.sudoku tr:nth-child(6) td { border-bottom: 2px solid #333; }
+.given { background:#eee; font-weight:bold; }
